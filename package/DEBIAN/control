@@ -1,0 +1,9 @@
+Package: com.skeuobili.app
+Name: SkeuoBili
+Version: 0.2.6
+Architecture: iphoneos-arm
+Description: Native iOS 6 skeuomorphic Bilibili client (Universal iPhone/iPad) with pure-Rust TLS 1.2/1.3 & DASH 1080P core, danmaku, multi-P offline cache, QR login and history sync.
+Maintainer: SkeuoBili
+Author: SkeuoBili
+Section: Multimedia
+Priority: optional

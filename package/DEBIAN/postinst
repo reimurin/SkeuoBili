@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+if [ -f /Applications/SkeuoBili.app/SkeuoBili ]; then
+    chmod 0755 /Applications/SkeuoBili.app/SkeuoBili
+fi
+if [ -f /Applications/SkeuoBili.app/skeuobili-core ]; then
+    chmod 0755 /Applications/SkeuoBili.app/skeuobili-core
+fi
+mkdir -p /var/mobile/Library/Preferences
+mkdir -p /var/mobile/Library/Caches/SkeuoBili/media
+mkdir -p /var/mobile/Library/Caches/SkeuoBili/covers
+chown -R mobile:mobile /var/mobile/Library/Caches/SkeuoBili || true
+su mobile -c uicache >/dev/null 2>&1 || true
+exit 0

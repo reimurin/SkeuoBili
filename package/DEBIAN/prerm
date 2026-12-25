@@ -1,0 +1,4 @@
+#!/bin/sh
+killall skeuobili-core >/dev/null 2>&1 || true
+killall SkeuoBili >/dev/null 2>&1 || true
+exit 0

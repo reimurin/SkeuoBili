@@ -1,0 +1,21 @@
+# Build & packaging outputs
+build/
+core/target/
+*.deb
+*.ipa
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.user
+.vscode/
+
+# Secrets / device-specific data (never commit)
+*.key
+*.pem
+*.shsh*
+*login*.txt
+session.json
+config.local.json
